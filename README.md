@@ -40,7 +40,7 @@ flowchart LR
 
 **0 LLM tokenı**, Qwen'in o istekte çalışmadığı anlamına gelir: cevap doğrudan veriden, bir kuraldan veya SQLite önbelleğinden gelir. CPU/embedding hesabı ve elektrik maliyeti sıfır değildir.
 
-![Kaynak destekli yanıt ve ölçümler](docs/images/kaynakli-yanit.png)
+![Mimari, kaynak kapsamı ve ölçüm paneli](docs/images/kaynakli-yanit.png)
 
 ## 🚀 Yerelde kurulum
 
