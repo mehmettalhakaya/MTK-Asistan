@@ -13,6 +13,12 @@ TEKNOFEST yarışmalarının katılım koşullarını, takvimlerini ve şartname
 
 ![MTK Asistan arayüzü](docs/images/ana-sayfa.png)
 
+## 🎬 Kısa Arayüz Turu
+
+Yarışma keşfi, kaynaklı soru-cevap ve çalışma ayrıntıları: gerçek uygulama ekranlarından 12 saniyelik GIF.
+
+![MTK Asistan kısa arayüz turu](docs/images/arayuz-turu.gif)
+
 ## ✨ Özellikler
 
 - Resmi yarışma sayfaları ve PDF şartnamelerini otomatik toplama ve yerelde saklama.
@@ -41,6 +47,12 @@ flowchart LR
 **0 LLM tokenı**, Qwen'in o istekte çalışmadığı anlamına gelir: cevap doğrudan veriden, bir kuraldan veya SQLite önbelleğinden gelir. CPU/embedding hesabı ve elektrik maliyeti sıfır değildir.
 
 ![Mimari, kaynak kapsamı ve ölçüm paneli](docs/images/kaynakli-yanit.png)
+
+### Kaynaklı soru-cevap
+
+Resmi takvimden doğrudan yanıt ve şartnameye dayalı açıklama aynı sohbette. Cevabın altından kaynak sayfasına geçilebilir.
+
+![Resmi kaynak bağlantılarıyla TEKNOFEST soru-cevap örneği](docs/images/soru-cevap.png)
 
 ## 🚀 Yerelde kurulum
 
@@ -106,6 +118,8 @@ Web motoru Ollama değil, **Transformers** çalışma zamanıdır. Model ve embe
 
 **Mehmet Talha Kaya** · Fırat Üniversitesi, Yazılım Mühendisliği
 
-[GitHub](https://github.com/mehmettalhakaya) · [LinkedIn](https://www.linkedin.com/in/mehmettalhakaya/) · [YouTube](https://www.youtube.com/@MEHMETTALHAKAYA-SE)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehmettalhakaya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehmettalhakaya/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MEHMETTALHAKAYA-SE)
 
 Üçüncü taraf veri ve modellerin lisansları kendi sahiplerine aittir. MercanAI derlemesinin lisansı **CC BY-SA 4.0**; özgün kaynak atıfları veri kartında ve kayıtların `source_*` alanlarında korunur. TEKNOFEST metinleri için ayrıca yeniden dağıtım lisansı varsayılmadığından belge kopyaları depoya eklenmez; resmi kaynaklardan indirilir.
