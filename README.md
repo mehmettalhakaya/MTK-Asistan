@@ -76,7 +76,7 @@ MercanAI veri seti **3.723.264 kayıt, 39 Parquet dosyası, yaklaşık 1 GB** i�
 .\.venv\Scripts\python.exe scripts/indir.py --veri
 ```
 
-Release arşivini alternatif olarak deponun **yanına** aç: `MercanAI-Turkce-SFT-QA-3.7M/data/*.parquet`. İki yöntemden biri yeterli.
+Alternatif olarak Release'teki 39 Parquet dosyasını deponun **yanındaki** `MercanAI-Turkce-SFT-QA-3.7M/data/` klasörüne indir. `dataset-card.zip` özgün veri kartı ve dosya hashlerini içerir. İki indirme yönteminden biri yeterli.
 
 Önceki **100 adımlık QLoRA pilotu**, bütün 3,7 milyon kayıtla eğitim değildir. Varsayılan uygulama hazır Qwen kullanır; **TEKNOFEST bilgisi fine-tuning'den değil RAG'den gelir.** Pilot adaptörü zorunlu değildir ve depoda model ağırlığı bulunmaz.
 
