@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0c0e16" />
+    <title>MTK Asistan · TEKNOFEST Rehberi</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <button id="menu" class="icon-button" aria-label="Yarışma listesini aç">
+          ☰</button
+        ><a href="/" class="brand-name"
+          ><span class="monogram">M</span
+          ><span
+            >MTK<span class="accent">asistan</span
+            ><small>TEKNOFEST REHBERİ</small></span
+          ></a
+        >
+      </div>
+      <div class="header-actions">
+        <span id="source-status"><i></i> Kaynaklar hazırlanıyor</span
+        ><button
+          id="info"
+          class="icon-button"
+          aria-label="Çalışma ayrıntılarını aç"
+        >
+          ⓘ
+        </button>
+      </div>
+    </header>
+    <div class="app-layout">
+      <aside id="sidebar" aria-label="Yarışma listesi">
+        <div class="sidebar-heading">
+          <h2>Yarışmalar <span id="competition-count">—</span></h2>
+          <button id="all" class="quiet">Tümü</button>
+        </div>
+        <label class="search"
+          ><span aria-hidden="true">⌕</span
+          ><input
+            id="search"
+            type="search"
+            placeholder="Yarışma ara…"
+            aria-label="Yarışma ara"
+        /></label>
+        <div id="competition-list" class="competition-list"></div>
+        <div class="sidebar-footer">
+          <span class="source-dot"></span> Resmi TEKNOFEST kaynakları<small
+            id="updated"
+            >İlk kaynak kontrolü yapılıyor…</small
+          ><button id="refresh" class="quiet">Kaynakları yenile ↻</button>
+        </div>
+      </aside>
+      <main>
+        <div class="toolbar">
+          <div class="mode-switch" role="group" aria-label="Sohbet modu">
+            <button id="teknofest-mode" class="selected" aria-pressed="true">
+              TEKNOFEST</button
+            ><button id="normal-mode" aria-pressed="false">
+              Normal sohbet
+            </button>
+          </div>
+          <button id="new-chat" class="quiet">＋ Yeni sohbet</button>
+        </div>
+        <div id="selected-bar" hidden>
+          <span id="selected-name"></span
+          ><button id="deselect" aria-label="Yarışma seçimini kaldır">×</button>
+        </div>
+        <section id="conversation" class="conversation" aria-label="Sohbet">
+          <div id="welcome" class="welcome">
+            <span class="welcome-mark" aria-hidden="true">✧</span>
+            <p class="eyebrow">FİKRİNDEN YARIŞMAYA</p>
+            <h1>
+              Birlikte doğru<br /><span class="accent">yarışmayı bulalım.</span>
+            </h1>
+            <p>
+              Katılım koşulları, tarihler ve şartnameler.<br />Yanıtların
+              yanında resmi kaynakları da gör.
+            </p>
+            <div id="suggestions" class="suggestions"></div>
+          </div>
+        </section>
+        <div class="bottom-area">
+          <div id="activity" role="status" aria-live="polite"></div>
+          <form id="chat-form">
+            <label class="sr-only" for="prompt">Sorunu yaz</label
+            ><textarea
+              id="prompt"
+              rows="1"
+              maxlength="5000"
+              placeholder="TEKNOFEST hakkında ne öğrenmek istersin?"
+            ></textarea
+            ><button
+              id="stop"
+              class="send-button"
+              type="button"
+              aria-label="Yanıtı durdur"
+              hidden
+            >
+              ■</button
+            ><button
+              id="send"
+              class="send-button"
+              type="submit"
+              aria-label="Soruyu gönder"
+            >
+              ↑
+            </button>
+          </form>
+          <p id="composer-note">
+            Yanıtları resmi kaynaklardan kontrol et.
+            <span>Enter ↵ gönderir</span>
+          </p>
+        </div>
+      </main>
+    </div>
+    <div id="backdrop" hidden></div>
+    <aside
+      id="details-panel"
+      class="details-panel"
+      hidden
+      aria-label="Çalışma ayrıntıları"
+    >
+      <div class="details-title">
+        <h2>Çalışma ayrıntıları</h2>
+        <button
+          id="close-details"
+          class="icon-button"
+          aria-label="Ayrıntıları kapat"
+        >
+          ×
+        </button>
+      </div>
+      <p class="muted">Sohbetin arkasında neler oluyor?</p>
+      <div class="detail-card">
+        <h3>Bu oturum</h3>
+        <strong id="session-total">0</strong><span>LLM tokenı</span>
+        <p id="session-requests">Henüz yanıt yok.</p>
+        <button id="export" class="secondary">Ölçümleri indir ↓</button>
+      </div>
+      <div class="detail-card">
+        <h3>Hibrit arama + RAG</h3>
+        <p>
+          BM25 + ChromaDB'de çok dilli E5 araması → RRF ile sıralama → kısa kaynak
+          parçaları → gerektiğinde Qwen3 8B.
+        </p>
+        <p>
+          Tarih, bağlantı, katalog ve kapsam dışı yanıtlarında LLM çağrısı
+          yapılmaz. Aynı kaynak sürümünde tekrarlanan RAG soruları önbellekten
+          döner.
+        </p>
+        <p id="coverage"></p>
+        <p id="semantic-status"></p>
+      </div>
+      <div class="detail-card">
+        <label for="model">Üretimde kullanılan model</label
+        ><select id="model">
+          <option value="hazir">Qwen3 8B · hazır model</option>
+          <option value="egitilmis">Qwen3 8B + pilot LoRA · deneysel</option>
+        </select>
+        <p>
+          Önceki testlerde pilot adaptör bazı görevlerde gerilediği için hazır
+          model varsayılandır. TEKNOFEST bilgisi model ağırlıklarından değil
+          güncellenen kaynaklardan gelir.
+        </p>
+      </div>
+      <p class="fine-print">
+        Token sayısı ücret değildir. Çıkarım yereldir; harici ücretli LLM API
+        çağrısı yoktur. E5 sorgu tokenları, yanıtlardaki ayrıntılarda ayrıca
+        gösterilir. Kaynaklar uygulama açıkken 24 saatte bir kontrol edilir.
+      </p>
+      <div id="system-notice" class="fine-print"></div>
+    </aside>
+  </body>
+</html>

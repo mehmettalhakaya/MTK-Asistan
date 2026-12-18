@@ -1,0 +1,251 @@
+{
+  "repository": "MercanAI/turkce-sft-qa-3.7m",
+  "revision": "cfbf1ab611704eb84c6dae7c0550c25b80b45636",
+  "source_url": "https://huggingface.co/datasets/MercanAI/turkce-sft-qa-3.7m",
+  "downloaded_utc": "2026-10-16T06:19:32Z",
+  "verification": "All source files match official byte sizes and LFS SHA-256 / Git blob SHA-1 hashes. Parquet metadata and schemas checked.",
+  "source_bytes": 1002195252,
+  "split_rows": {
+    "test": 37106,
+    "train": 3648997,
+    "validation": 37161
+  },
+  "total_rows": 3723264,
+  "schema": "messages: list<element: struct<role: string, content: string>>\n  child 0, element: struct<role: string, content: string>\n      child 0, role: string\n      child 1, content: string\nsource_dataset: string\nsource_url: string\nsource_license: string\nsource_row: int64\nquality_score: double\ndedup_hash: string",
+  "parquet_files": [
+    {
+      "path": "data/test-00000.parquet",
+      "bytes": 11043534,
+      "rows": 37106,
+      "sha256": "7f7d663d1a9e5064b4cebb0bd2d52f7b2699ed47616ad1f091c922c74ab79764"
+    },
+    {
+      "path": "data/train-00000.parquet",
+      "bytes": 24222048,
+      "rows": 100000,
+      "sha256": "97e518f432802c4a3f1c3ad3b3221791c7835e3e6330420ac83df7af19e0ec2b"
+    },
+    {
+      "path": "data/train-00001.parquet",
+      "bytes": 50252916,
+      "rows": 100000,
+      "sha256": "d76d86b9d4988ece7cc97b666d07b450676535797cd860b3cc4d94756e475b6a"
+    },
+    {
+      "path": "data/train-00002.parquet",
+      "bytes": 40151125,
+      "rows": 100000,
+      "sha256": "ce9198f4b19ce083e153c025e1b0eb7d4d9be1fa2ee9c3d7b803d8e038bb2d36"
+    },
+    {
+      "path": "data/train-00003.parquet",
+      "bytes": 12442495,
+      "rows": 100000,
+      "sha256": "8d24b3fd8b25d73422e3eff5618e36322de3c7ffe05ccb42271888d3d8d23637"
+    },
+    {
+      "path": "data/train-00004.parquet",
+      "bytes": 52426236,
+      "rows": 100000,
+      "sha256": "00fe1a51d8cbda3f4dbd3d87383a488a5c013fdde4944cccfa4e6806c68e21a6"
+    },
+    {
+      "path": "data/train-00005.parquet",
+      "bytes": 28816076,
+      "rows": 100000,
+      "sha256": "a61db86097c33e309092f2d57e574c3a10907b4c5b588e93a8c7c6feb8ef2007"
+    },
+    {
+      "path": "data/train-00006.parquet",
+      "bytes": 28943791,
+      "rows": 100000,
+      "sha256": "eaf492fb71e4794bbea4d01585b481f9538cfc4f8ea982d81c10ffa748f7801d"
+    },
+    {
+      "path": "data/train-00007.parquet",
+      "bytes": 28867445,
+      "rows": 100000,
+      "sha256": "5770bc0d715f27fc3b76fa2c25b8a7f506430ddff898de51d81a9d3c6171a2dc"
+    },
+    {
+      "path": "data/train-00008.parquet",
+      "bytes": 81898460,
+      "rows": 100000,
+      "sha256": "038e79a8cc2aaf2c984c2ed13637ac9454adebb585e99a7bc395a8245e4ad244"
+    },
+    {
+      "path": "data/train-00009.parquet",
+      "bytes": 99060806,
+      "rows": 100000,
+      "sha256": "3d7b4f461bb1fee1a08a7fe90f4473aedef7540458d06e228726b798be200b7f"
+    },
+    {
+      "path": "data/train-00010.parquet",
+      "bytes": 95578232,
+      "rows": 100000,
+      "sha256": "60aa4471428e1011c8adb58d77e47745a49b22d30d3f8f5d02e06a8f4a3e5c81"
+    },
+    {
+      "path": "data/train-00011.parquet",
+      "bytes": 72477882,
+      "rows": 100000,
+      "sha256": "50a1003e469f58701f8e3ef790fb86ac0e5222bb13c0d6769fe2c8910972ff03"
+    },
+    {
+      "path": "data/train-00012.parquet",
+      "bytes": 89046651,
+      "rows": 100000,
+      "sha256": "566e8183a9db8d9c1a1709ae0f5a2c42b84e19ec3a88a4a1500c3d9aa4eaa25e"
+    },
+    {
+      "path": "data/train-00013.parquet",
+      "bytes": 23367778,
+      "rows": 100000,
+      "sha256": "e9981acfb8b6015a250c7c83bed404db311a5c8deace2c8d60a07761dfd25c27"
+    },
+    {
+      "path": "data/train-00014.parquet",
+      "bytes": 6422966,
+      "rows": 100000,
+      "sha256": "b1d4b698ee94357c64551f77b867613d7943f6ada5394aea446ec65a36235434"
+    },
+    {
+      "path": "data/train-00015.parquet",
+      "bytes": 5279436,
+      "rows": 100000,
+      "sha256": "3b8519c17672ecd1029ecea7950aab2d6414528f5654ba0f51f6373f9cf34280"
+    },
+    {
+      "path": "data/train-00016.parquet",
+      "bytes": 6405630,
+      "rows": 100000,
+      "sha256": "4f50afbf965ab14d12646b8eac72d860992526addc0eede40d710d3ba8a6310a"
+    },
+    {
+      "path": "data/train-00017.parquet",
+      "bytes": 5688387,
+      "rows": 100000,
+      "sha256": "642a19b0c5f5d5e98032c015e31d0d6848d3386f31af1640770d687836f63f48"
+    },
+    {
+      "path": "data/train-00018.parquet",
+      "bytes": 6074246,
+      "rows": 100000,
+      "sha256": "d8f0221b6d3b0ed3f06163351311ad642d02231b020c31561401318880cbe72d"
+    },
+    {
+      "path": "data/train-00019.parquet",
+      "bytes": 6021974,
+      "rows": 100000,
+      "sha256": "5b19307490ce9f343d6825ca1693cac46d71daa947fe525dc7b2563c763a6546"
+    },
+    {
+      "path": "data/train-00020.parquet",
+      "bytes": 5736766,
+      "rows": 100000,
+      "sha256": "532dd3b4b3c246893c1e5a30eeacd3e54587c96045ce93b171d782ddc8d0654f"
+    },
+    {
+      "path": "data/train-00021.parquet",
+      "bytes": 6035328,
+      "rows": 100000,
+      "sha256": "fb17c6691cdd27b104cb4a1e7cd22897d89cbb6c6cd6a648a076255e447d64ea"
+    },
+    {
+      "path": "data/train-00022.parquet",
+      "bytes": 5751191,
+      "rows": 100000,
+      "sha256": "6c8853b2fe6138acdcef86f9520b5601309dd2755ccc85748c79aeb166425a2e"
+    },
+    {
+      "path": "data/train-00023.parquet",
+      "bytes": 5911131,
+      "rows": 100000,
+      "sha256": "46f3cfb83797a52fe9ae692a7d0404850ff509ad819f48272dde1dcea26acf9b"
+    },
+    {
+      "path": "data/train-00024.parquet",
+      "bytes": 6105729,
+      "rows": 100000,
+      "sha256": "0f8f01e377f5d3f128db0bab561d01e1d4478d4a71e66a10dd4ab60acd085ecd"
+    },
+    {
+      "path": "data/train-00025.parquet",
+      "bytes": 4584559,
+      "rows": 100000,
+      "sha256": "d8ed38e10f6b19159ec342f06633d2380d205a248a3967e04c5e24fae179760a"
+    },
+    {
+      "path": "data/train-00026.parquet",
+      "bytes": 5045535,
+      "rows": 100000,
+      "sha256": "00de948a841201a1dd2234605b50a4cd7c1b5f37a95a46a0673275d974780261"
+    },
+    {
+      "path": "data/train-00027.parquet",
+      "bytes": 5037719,
+      "rows": 100000,
+      "sha256": "ef659db32c49e52ebf077f26ea0ce0adf278740d25f03b094cbb20fe0eeaceef"
+    },
+    {
+      "path": "data/train-00028.parquet",
+      "bytes": 10191889,
+      "rows": 100000,
+      "sha256": "49f4cdba0dba3cf6fcd09f0bc0b7f105945c09b06805186b9a7ee4da68625391"
+    },
+    {
+      "path": "data/train-00029.parquet",
+      "bytes": 22532281,
+      "rows": 100000,
+      "sha256": "d53c2760fdd5d0164069cec1a1224b800959928f0e843c4f9aeb3d495d051ac1"
+    },
+    {
+      "path": "data/train-00030.parquet",
+      "bytes": 19355544,
+      "rows": 100000,
+      "sha256": "e7de0c7c805aa2c8f38e24ba3c32d2ce899504eb99c1a602241199291412b3fa"
+    },
+    {
+      "path": "data/train-00031.parquet",
+      "bytes": 13936724,
+      "rows": 100000,
+      "sha256": "43c40c28e7409076f6f4bfa1ba5f3c6263cea30eda8ebffd5f8b6fb28e2e9bd2"
+    },
+    {
+      "path": "data/train-00032.parquet",
+      "bytes": 20403920,
+      "rows": 100000,
+      "sha256": "563d6b812683bd6dd2be2ece80cb2a790786e7521e6bf19ccd3beb940906cea2"
+    },
+    {
+      "path": "data/train-00033.parquet",
+      "bytes": 40249075,
+      "rows": 100000,
+      "sha256": "f3f4fb9b0193bd7235bccaa606a9a36e0d2eb80075439b734dc21ac76ec5de14"
+    },
+    {
+      "path": "data/train-00034.parquet",
+      "bytes": 8780840,
+      "rows": 100000,
+      "sha256": "f57287b15ef9b995a8c49fa88b1b8d4ed077e58ef26f41eea67f24aae748a6ea"
+    },
+    {
+      "path": "data/train-00035.parquet",
+      "bytes": 23015602,
+      "rows": 100000,
+      "sha256": "b534c654ace230d60974ef5936ec1851bcfff21bee281d97c2adf877a0029be5"
+    },
+    {
+      "path": "data/train-00036.parquet",
+      "bytes": 13936593,
+      "rows": 48997,
+      "sha256": "fb9d1660d2244fd40228b288d1a244dd43c240020341207a6c9713fa760bc81d"
+    },
+    {
+      "path": "data/validation-00000.parquet",
+      "bytes": 11078535,
+      "rows": 37161,
+      "sha256": "bf42aea89afde3ee9641c4bc9965446ee00d23fb535b4ff40a54438affd62e58"
+    }
+  ]
+}

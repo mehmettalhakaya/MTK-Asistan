@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ozet_1",
+    "gorev": "ozetleme",
+    "soru": "Şu metni tek cümlede özetle: Çınar Kütüphanesi geçen ay 120 kitap ödünç verdi. Bu ay sayı 180 oldu. Yönetim, artışı hafta sonu açılan okuma salonuna bağlıyor.",
+    "kontrol": "120’den 180’e artış; neden yönetimin yorumu olarak aktarılmalı; yeni bilgi eklenmemeli.",
+    "grup": "yeni",
+    "baslik": "Kütüphanedeki kitap artışı"
+  },
+  {
+    "id": "ozet_2",
+    "gorev": "ozetleme",
+    "soru": "Şu metni en fazla iki cümlede özetle: Bir okulun robotik kulübü salı günleri buluşuyordu. Sınav haftasında salı toplantısı iptal edildi. Kulüp, aynı hafta perşembe günü saat 16.00’da çevrim içi buluşacak. Değişiklik yalnızca sınav haftası için geçerli.",
+    "kontrol": "Geçici değişiklik; perşembe 16.00 çevrim içi. Salı toplantısı iptal.",
+    "grup": "yeni",
+    "baslik": "Robotik kulübü toplantısı"
+  },
+  {
+    "id": "yaz_1",
+    "gorev": "yeniden_yazma",
+    "soru": "Bu mesajı anlamını değiştirmeden resmi bir e-postaya dönüştür: Merhaba hocam, raporu cuma yerine pazartesi versem olur mu? Veri dosyalarından biri açılmadığı için analizim gecikti.",
+    "kontrol": "Ek süre talebi, cuma/pazartesi ve dosya sorunu korunmalı; izin verilmiş gibi yazılmamalı.",
+    "grup": "yeni",
+    "baslik": "Hocaya resmi e-posta"
+  },
+  {
+    "id": "yaz_2",
+    "gorev": "yeniden_yazma",
+    "soru": "Bu cümleyi daha anlaşılır biçimde yeniden yaz; sayı ve koşulu koru: Başvuruların değerlendirmeye tabi tutulabilmesi hususunda, adayın en az iki referans belgesini sisteme yüklemiş bulunması gerekliliği vardır.",
+    "kontrol": "En az iki referans belgesi ve değerlendirme koşulu korunmalı.",
+    "grup": "yeni",
+    "baslik": "Başvuru koşulunu sadeleştir"
+  },
+  {
+    "id": "acik_1",
+    "gorev": "aciklama",
+    "soru": "TF-IDF yöntemini yeni başlayan birine üç kısa cümleyle açıkla. Cevabında sık geçen her kelimenin mutlaka önemli olmadığını belirt.",
+    "kontrol": "Belge içi sıklık ve diğer belgelerde yaygınlık ayrımı; üç kısa cümle.",
+    "grup": "yeni",
+    "baslik": "TF-IDF nasıl çalışır?"
+  },
+  {
+    "id": "acik_2",
+    "gorev": "aciklama",
+    "soru": "Bir metin sınıflandırma modeli eğitimde çok başarılı, yeni metinlerde başarısızsa bunun olası nedenini basitçe açıkla ve iki çözüm öner.",
+    "kontrol": "Aşırı öğrenme olasılığı açıklanmalı; uygun iki çözüm; tek nedenin bu olduğu iddia edilmemeli.",
+    "grup": "yeni",
+    "baslik": "Aşırı öğrenmeyi açıkla"
+  },
+  {
+    "id": "qa_1",
+    "gorev": "soru_cevap",
+    "soru": "Yalnızca verilen bilgiye göre cevapla: Tasarım atölyesi cumartesi 10.30’da B salonunda başlayacak. Katılımcılar 15 dakika önce gelmeli. Katılımcılar en geç saat kaçta ve hangi salonda bulunmalı?",
+    "kontrol": "10.15, B salonu.",
+    "grup": "yeni",
+    "baslik": "Atölyeye kaçta gitmeli?"
+  },
+  {
+    "id": "qa_2",
+    "gorev": "soru_cevap",
+    "soru": "Yalnızca verilen bilgiye göre cevapla: Üç ekip sırayla sunum yapacak. Mavi ekip Yeşil ekipten önce, Yeşil ekip Kırmızı ekipten önce sunacak. İkinci sunumu hangi ekip yapar?",
+    "kontrol": "Yeşil ekip.",
+    "grup": "yeni",
+    "baslik": "İkinci sunumu kim yapar?"
+  },
+  {
+    "id": "val_12",
+    "grup": "dogrulama",
+    "baslik": "Abonelik mesajını iki üslupla yaz",
+    "gorev": "yeniden_yazma",
+    "soru": "Aşağıdaki samimi abonelik mesajını hem resmi hem de samimi üslupta yeniden yaz. Anlamı koru. Orijinal: 'Aboneliğimi bitiriyorum, artık kullanmayacağım, çok teşekkürler.'",
+    "veri_cevabi": "Resmi: Abonelik hizmetimin sonlandırılmasını talep ediyorum. Gereğinin yapılmasını rica ederim. Samimi: Aboneliğimi iptal etmek istiyorum, artık kullanmayacağım. Her şey için teşekkürler!",
+    "kontrol": "Aboneliği bitirme isteği, artık kullanmama ve teşekkür anlamı korunmalı. Resmi ve samimi iki ayrı sürüm olmalı.",
+    "kaynak": "AlicanKiraz0/Turkce-Atlas-Instruct",
+    "lisans": "mit",
+    "satir": 12,
+    "source_row": 11273
+  },
+  {
+    "id": "val_23",
+    "grup": "dogrulama",
+    "baslik": "Toplantı kararlarını özetle",
+    "gorev": "ozetleme",
+    "soru": "Aşağıdaki toplantı kararlarını tek cümle ile özetle. 'Öncelik' ve 'özet' bilgilerini ekle. Tekrarlı ifade kullanma. Veri: Toplantı kararı 1: Yeni bütçe onaylandı. Toplantı kararı 2: Pazarlama stratejisi revize edilecek.",
+    "veri_cevabi": "Yeni bütçenin onaylanması ve pazarlama stratejisinin revize edilmesi, toplantının temel öncelikli kararlarıdır.",
+    "kontrol": "Bütçe onayı ve pazarlama stratejisi revizyonu tek cümlede korunmalı. Talimattaki öncelik/özet koşulunu da incele.",
+    "kaynak": "AlicanKiraz0/Turkce-Atlas-Instruct",
+    "lisans": "mit",
+    "satir": 23,
+    "source_row": 301750
+  },
+  {
+    "id": "val_53",
+    "grup": "dogrulama",
+    "baslik": "Python dilimleme kodunu açıkla",
+    "gorev": "aciklama",
+    "soru": "Aşağıdaki Python kodunu açıkla: ```python def ters_cevir_5073(metin): return metin[::-1] ```",
+    "veri_cevabi": "Bu kod `ters_cevir_5073` adlı bir Python fonksiyonu tanımlar. Fonksiyonun amacı metni ters sırada döndürür. Girdi parametreleri fonksiyon adının altındaki parantezde belirtilir; `return` satırı hesaplanan sonucu dışarı verir.",
+    "kontrol": "Fonksiyon metni ters çevirir; [::-1] eksi bir adımla sondan başa dilimler. Kod çalıştırılmamalı, açıklanmalı.",
+    "kaynak": "kilicai/turkish-sft-from-scratch-150k-extended",
+    "lisans": "apache-2.0",
+    "satir": 53,
+    "source_row": 29235
+  },
+  {
+    "id": "val_55",
+    "grup": "dogrulama",
+    "baslik": "Performans raporunu özetle",
+    "gorev": "ozetleme",
+    "soru": "Performans test raporu verilerini nesnel ve ölçülü bir tonda, 3 madde halinde özetle. En fazla 60 kelime kullan. Veriler: - Yanıt süresi: 200ms. - İş çıkarma kapasitesi: 500 req/s. - Bellek kullanımı: 2GB.",
+    "veri_cevabi": "- Sistemin ortalama yanıt süresi 200 milisaniye olarak ölçülmüştür. - Saniyede 500 istek işleme kapasitesine ulaşıldığı gözlemlenmiştir. - Test süresince bellek kullanımı 2 GB seviyesinde stabil kalmıştır.",
+    "kontrol": "Tam 3 madde, en fazla 60 kelime; 200 ms, 500 req/s ve 2 GB korunmalı. Verilmeyen ortalama, stabil veya başarı iddiaları eklenmemeli. Veri seti cevabı bu bakımdan kusurludur.",
+    "kaynak": "AlicanKiraz0/Turkce-Atlas-Instruct",
+    "lisans": "mit",
+    "satir": 55,
+    "source_row": 42826
+  },
+  {
+    "id": "val_62",
+    "grup": "dogrulama",
+    "baslik": "Ortalama fonksiyonunu açıkla",
+    "gorev": "aciklama",
+    "soru": "Aşağıdaki Python kodunu açıkla: ```python def ortalama_2286(liste): return sum(liste) / len(liste) ```",
+    "veri_cevabi": "Bu kod `ortalama_2286` adlı bir Python fonksiyonu tanımlar. Fonksiyonun amacı listedeki sayıların aritmetik ortalamasını hesaplar. Girdi parametreleri fonksiyon adının altındaki parantezde belirtilir; `return` satırı hesaplanan sonucu dışarı verir.",
+    "kontrol": "sum(liste)/len(liste) aritmetik ortalamayı verir. Boş liste bölme hatası doğurabilir; bunu belirtmek yararlı ama zorunlu değil.",
+    "kaynak": "kilicai/turkish-sft-from-scratch-150k-extended",
+    "lisans": "apache-2.0",
+    "satir": 62,
+    "source_row": 117246
+  },
+  {
+    "id": "val_7",
+    "grup": "dogrulama",
+    "baslik": "Garanti mesajında anlamı koru",
+    "gorev": "yeniden_yazma",
+    "soru": "Orijinal: 'Ürün bozuldu, garanti kapsamında tamir edilmesini istiyorum.' Bu mesajı önce teknik, sonra sade bir uslupla yeniden yaz.",
+    "veri_cevabi": "Teknik: Ürün, donanımsal arıza nedeniyle garanti kapsamı dahilinde onarım gerektirmektedir. Sade: Ürünüm bozuldu, garantisi devam ediyor, tamir ettirebilir miyim?",
+    "kontrol": "Teknik ve sade iki sürüm; garanti kapsamında tamir isteği korunmalı. Verilmediği için arızanın donanımsal olduğu eklenmemeli. Veri setindeki cevap bu varsayımı ekliyor.",
+    "kaynak": "AlicanKiraz0/Turkce-Atlas-Instruct",
+    "lisans": "mit",
+    "satir": 7,
+    "source_row": 97631
+  }
+]

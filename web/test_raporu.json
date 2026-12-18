@@ -1,0 +1,115 @@
+{
+  "gruplar": [
+    {
+      "id": "val_53",
+      "soru": "Aşağıdaki Python kodunu açıkla: ```python def ters_cevir_5073(metin): return metin[::-1] ```",
+      "yorum": "Her iki model metnin ters çevrildiğini ve dilimlemeyi doğru açıkladı. Hazır model 256 token sınırında örneğini tamamlayamadı. Eğitimli model 79 tokenla yanıtladı; son cümlede tekrar var.",
+      "cevaplar": [
+        {
+          "tur": "sonuc",
+          "cevap": "Verdiğiniz Python fonksiyonu, bir metni tersine çevirmektedir. Fonksiyonun adı `ters_cevir_5073`'tir ve tek bir parametre alır: `metin`.\n\n### Kod Açıklaması:\n```python\ndef ters_cevir_5073(metin):\n    return metin[::-1]\n```\n\n- `def ters_cevir_5073(metin):`  \n  Bu satır, adı `ters_cevir_5073` olan bir fonksiyon tanımlar. Fonksiyon, bir `metin` parametresi alır.\n\n- `return metin[::-1]`  \n  Bu satır, `metin` değişkeninin tersine çevrilmiş halini döndürür.  \n  `[::-1]` ifadesi, Python'da dizilerin (string, list vb.) tersine çevrilmesi için kullanılan bir dilimleme (slicing) operatördür.\n\n### Örnek Kullanım:\n```python\nprint(ters_cevir_5073(\"Merhaba\"))  # Çı",
+          "model": "hazir",
+          "giris_token": 72,
+          "cikis_token": 256,
+          "toplam_token": 328,
+          "sure_saniye": 36.41102750005666,
+          "ilk_token_saniye": 0.5863879000535235,
+          "ilk_metin_saniye": 0.9094844999490306,
+          "token_saniye": 7.030837017702992,
+          "sinira_ulasti": true,
+          "durduruldu": false,
+          "silinen_mesaj": 0
+        },
+        {
+          "tur": "sonuc",
+          "cevap": "Bu kod, bir metni tersine çevirir. Metin değişkeni, tersine çevrilmesi gereken metni temsil eder. [::-1] ifadesi, Python'da bir dizinin tersine çevrilmesi için kullanılan bir dilimleme (slicing) teknikidir. Bu kod, metni tersine çevirir.",
+          "model": "egitilmis",
+          "giris_token": 72,
+          "cikis_token": 79,
+          "toplam_token": 151,
+          "sure_saniye": 14.43483390007168,
+          "ilk_token_saniye": 0.22041459998581558,
+          "ilk_metin_saniye": 0.4006369999842718,
+          "token_saniye": 5.472872119408849,
+          "sinira_ulasti": false,
+          "durduruldu": false,
+          "silinen_mesaj": 0
+        }
+      ]
+    },
+    {
+      "id": "val_55",
+      "soru": "Performans test raporu verilerini nesnel ve ölçülü bir tonda, 3 madde halinde özetle. En fazla 60 kelime kullan. Veriler: - Yanıt süresi: 200ms. - İş çıkarma kapasitesi: 500 req/s. - Bellek kullanımı: 2GB.",
+      "yorum": "Her iki model üç sayısal değeri korudu, ancak düşük gecikme/yüksek performans/optimal kullanım gibi veriyle desteklenmeyen kalite yorumları ekledi. Eğitimli model maddeleri ayrı satırlara koymadı. Nesnel özet ölçütü tam sağlanmadı.",
+      "cevaplar": [
+        {
+          "tur": "sonuc",
+          "cevap": "1. Yanıt süresi 200ms olarak ölçülerek düşük gecikme sağlandı.  \n2. İş çıkarma kapasitesi 500 req/s ile yüksek performans sunuldu.  \n3. Bellek kullanımı 2GB olarak kontrol edildi.",
+          "model": "hazir",
+          "giris_token": 118,
+          "cikis_token": 64,
+          "toplam_token": 182,
+          "sure_saniye": 8.832373799989,
+          "ilk_token_saniye": 0.28423800005111843,
+          "ilk_metin_saniye": 0.5631412999937311,
+          "token_saniye": 7.246070133499072,
+          "sinira_ulasti": false,
+          "durduruldu": false,
+          "silinen_mesaj": 0
+        },
+        {
+          "tur": "sonuc",
+          "cevap": "1. Yanıt süresi 200ms olarak ölçülerek, performans standartlarına uygun. 2. İş çıkarma kapasitesi 500 req/s, yüksek yoğunluklarda dengeli. 3. Bellek kullanımı 2GB, sistem kaynaklarının optimal kullanımı sağlıyor.",
+          "model": "egitilmis",
+          "giris_token": 118,
+          "cikis_token": 73,
+          "toplam_token": 191,
+          "sure_saniye": 8.361450000084005,
+          "ilk_token_saniye": 0.2244407000252977,
+          "ilk_metin_saniye": 0.5348842000821605,
+          "token_saniye": 8.73054314733289,
+          "sinira_ulasti": false,
+          "durduruldu": false,
+          "silinen_mesaj": 0
+        }
+      ]
+    },
+    {
+      "id": "val_12",
+      "soru": "Aşağıdaki samimi abonelik mesajını hem resmi hem de samimi üslupta yeniden yaz. Anlamı koru. Orijinal: 'Aboneliğimi bitiriyorum, artık kullanmayacağım, çok teşekkürler.'",
+      "yorum": "Hazır model anlamı koruyan tek bir yeniden yazım verdi, resmi ve samimi iki sürüm üretmedi. Eğitimli model mesajı yeniden yazmak yerine açıklama yaptı. Her ikisi de iki üslup talimatını karşılayamadı.",
+      "cevaplar": [
+        {
+          "tur": "sonuc",
+          "cevap": "Aboneliğimi sona erdireceğim, artık kullanmayacağım. Çok teşekkür ederim.",
+          "model": "hazir",
+          "giris_token": 100,
+          "cikis_token": 27,
+          "toplam_token": 127,
+          "sure_saniye": 2.2672709999606013,
+          "ilk_token_saniye": 0.18179559998679906,
+          "ilk_metin_saniye": 0.5706719999434426,
+          "token_saniye": 11.908589665932825,
+          "sinira_ulasti": false,
+          "durduruldu": false,
+          "silinen_mesaj": 0
+        },
+        {
+          "tur": "sonuc",
+          "cevap": "Kısa bir mesaj, resmi bir hâle getirilirken samimi bir tona sahip olmamı sağlar. \"Aboneliğimi bitiriyorum, artık kullanmayacağım, çok teşekkürler.\" ifadesi, bir hizmeti kullanma süresini tamamladığını, artık kullanmayı planlamadığını ve hizmeti kullandığı için teşekkür ettiğini belirtir. Bu mesaj, resmi bir hâle getirirken samimi bir tona sahip olmamı sağlar.",
+          "model": "egitilmis",
+          "giris_token": 100,
+          "cikis_token": 127,
+          "toplam_token": 227,
+          "sure_saniye": 13.382934299996123,
+          "ilk_token_saniye": 0.20574050000868738,
+          "ilk_metin_saniye": 0.5120569000719115,
+          "token_saniye": 9.489697636790819,
+          "sinira_ulasti": false,
+          "durduruldu": false,
+          "silinen_mesaj": 0
+        }
+      ]
+    }
+  ]
+}
